@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-05_12",
+  "valid_from": "2026-12-05T13:00:00Z",
+  "valid_to": "2026-12-07T12:00:00Z",
+  "published_at": "2026-12-05T10:46:47Z",
+  "files": [
+    "t2m.gif",
+    "neve_attuale.gif",
+    "neve_cum.gif",
+    "vento10m.gif",
+    "nuvolosita_totale.gif",
+    "umidita_relativa.gif",
+    "bulbo_umido.gif",
+    "dewpoint.gif",
+    "zero_termico.gif",
+    "precip_oraria.gif"
+  ]
+}
