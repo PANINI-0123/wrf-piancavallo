@@ -1,0 +1,22 @@
+{
+  "run": "2026-12-11_12",
+  "valid_from": "2026-12-11T13:00:00Z",
+  "valid_to": "2026-12-13T12:00:00Z",
+  "published_at": "2026-12-11T15:29:14Z",
+  "files": [
+    "t2m.gif",
+    "neve_attuale.gif",
+    "neve_cum.gif",
+    "vento10m.gif",
+    "nuvolosita_totale.gif",
+    "umidita_relativa.gif",
+    "bulbo_umido.gif",
+    "dewpoint.gif",
+    "zero_termico.gif",
+    "precip_oraria.gif",
+    "skewt_piancavallo.gif",
+    "meteogramma_piancavallo.png",
+    "meteogramma_semplice_piancavallo.png",
+    "meteogramma_semplice_pordenone.png"
+  ]
+}
